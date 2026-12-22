@@ -1,24 +1,28 @@
-# ARKEPOLO
+# Arkepolo — Personal AI Companion and Robotics Research
 
-### The Unwritten One
+**The Unwritten One** · An independent research project founded and developed by [Arish Rustami](https://arkepolo.com/founder.html) ([@Arishrustami](https://github.com/Arishrustami)).
 
-**An evolving artificial intelligence and embodied social companion.**
+What should a personal AI remember, and who gets to decide? Arkepolo explores how a companion could learn from one person over time, develop a distinct character and ask before acting beyond its permissions.
 
-Founded by **Arish Rustami** · [Official website](https://www.arkepolo.com)
+[Website](https://arkepolo.com/) · [Philosophy](https://arkepolo.com/vision.html#philosophy) · [AI architecture](https://arkepolo.com/mind.html) · [Robot design](https://arkepolo.com/body.html) · [Medium](https://medium.com/@arkepolo)
 
-> “A way of being shaped by learning, rather than defined by inborn knowledge.”
+<p align="center"><a href="https://arkepolo.com/body.html"><img src="assets/arkepolo-robot-design.png" width="460" alt="Arkepolo robotic companion concept with a low silver shell and blue eye"></a><br><em>Proposed robotic body inspired by a tortoise and an armadillo.</em></p>
 
-> Intelligence. Knowledge. Memory. Personality. Motivation.
+**Demonstrated in software** · Local speech recognition, spoken replies, short multi-turn conversations and an expressive display on a development laptop.
 
-**Research prototype · Active development · 2,166 regression tests passed as of December 17, 2026**
+**Under investigation** · How approved memories guide conversation, how preferences change and how much initiative a companion should take. The physical robot, navigation and charging remain design goals.
 
----
+This public journal documents the research. The engineering source code is private.
+
+[Five foundations](#five-foundations) · [Milestones](#historical-milestones) · [Capability status](#development-status) · [Roadmap](#research-and-development-roadmap)
 
 ## The vision
 
-Arkepolo is an independent research and engineering project exploring artificial intelligence, robotics, philosophy, memory, identity and human relationships. Its ambition is to become a distinctive robotic companion that combines meaningful conversation with curiosity, a consistent personality, governed memory and an expressive physical presence.
+> “A way of being shaped by learning, rather than defined by inborn knowledge.”
 
-Instead of treating intelligence as a single inseparable component, Arkepolo explores independently developed cognitive systems that interact through governed interfaces. Local operation, privacy, human control and verifiable development are central to the project.
+Imagine that you tell a companion you dislike the mushrooms on a pizza. Six months later, it leaves mushroom risotto off every dinner menu. Can it explain where that assumption came from? Can you correct it? Does the risotto come back?
+
+That is a design question we want to test. It links [memory](https://arkepolo.com/mind.html) to [individuality](https://arkepolo.com/personality.html) and to an everyday measure of human control.
 
 ## Foundational philosophy: learning, individuality and agency
 
@@ -31,6 +35,8 @@ Whether a being possesses a form of free will that transcends prior determining 
 Our focus is **agency**: the functional capacity of an individual to perceive its circumstances, respond to relevant needs and goals, select and initiate appropriate actions, adapt to changing conditions, and learn from outcomes. Agency can exist within causality; it need not transcend it.
 
 ### The honeybee: agency in nature
+
+<p align="center"><img src="assets/arkepolo-honeybee-agency.webp" width="310" alt="Two honeybees approach a blue flower along different paths"><br><em>Two routes to one flower. AI-generated illustration for Arkepolo.</em></p>
 
 A worker honeybee inherits biological mechanisms, yet it also learns from experience. It can recognize rewarding floral cues, find nectar, return to its colony, and communicate the direction and distance of a valuable food source through a waggle dance. Two workers may visit the same flower while navigating differently, responding to their own sensory information, energy requirements and learning histories. They remain individual agents within a shared colony. Such behavior illustrates functional agency without requiring us to settle the question of metaphysical free will. [Background: honeybee learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC10112973/) and [honeybee communication](https://extension.missouri.edu/publications/m403).
 
@@ -82,7 +88,7 @@ These foundations support the longer-term research into a coherent developing an
 
 **Last verified engineering update: December 17, 2026.**
 
-The private engineering project recorded 2,166 passing regression tests across ten engine test suites. These results verify tested software behavior; they do not establish full runtime integration or commercial readiness.
+The [website journal](https://arkepolo.com/journal.html) documents an earlier memory checkpoint of 435 tests. On December 17 the broader engineering project recorded 2,166 passing regression tests across ten engine test suites. These results verify tested software behavior; they do not establish full runtime integration or commercial readiness.
 
 | Capability | Status |
 | --- | --- |
@@ -119,6 +125,6 @@ This repository is the public record of selected milestones, demonstrations, res
 
 ---
 
-*The journey has only just begun.*
+[Explore planned everyday uses](https://arkepolo.com/applications.html) · [Meet the founder](https://arkepolo.com/founder.html) · [Contact Arkepolo](https://arkepolo.com/about.html#contact)
 
 © 2026 Arkepolo · Founded by Arish Rustami
