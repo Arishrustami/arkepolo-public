@@ -128,3 +128,38 @@ This repository is the public record of selected milestones, demonstrations, res
 [Explore planned everyday uses](https://arkepolo.com/applications.html) · [Meet the founder](https://arkepolo.com/founder.html) · [Contact Arkepolo](https://arkepolo.com/about.html#contact)
 
 © 2026 Arkepolo · Founded by Arish Rustami
+
+
+## Awakening — evidence ledger
+
+**Public record reviewed: December 22, 2026.** Engineering validation below is dated to its recorded checkpoint; this is a documentation update, not a new engine release.
+
+| Evidence | Recorded result | Scope |
+| --- | ---: | --- |
+| Regression tests | 2,166 passing | Ten engine test suites, December 17 |
+| Memory foundations | 64 passing tests | v0.2.0-alpha.1 |
+| Memory architecture | 204 passing tests | v0.2.0-alpha.2 |
+| Memory governance | 435 passing tests | v0.2.0-alpha.3, December 13 |
+| Python source inventory | 12,109 lines | Historical CP002-C snapshot, not current total |
+| Verified source files | 59 | Historical memory checkpoint |
+| Memory schema | 004 | Historical memory checkpoint |
+
+The memory test counts describe successive checkpoints and must not be added to the later regression total. A fresh source inventory is required before reporting a newer Python line count. Source size is not a measure of intelligence or autonomy.
+
+### Research tracks
+
+| Track | Evidence state | Next validation target |
+| --- | --- | --- |
+| Local intelligence | Demonstrated | Repeatable, reliable conversational reasoning |
+| Governed memory | Checkpoint validated | Authorized runtime retrieval and recovery |
+| Voice and auditory interaction | Demonstrated in experimental software | Reliable low-latency spoken turn-taking |
+| Expressive display | Demonstrated on development laptop | Consistent visual and conversational states |
+| Hands-free interaction | Experimental | Robust activation and interruption control |
+| Individuality and motivation | Research in progress | Reviewed learning, preferences and bounded initiative |
+| Safety and human oversight | Memory governance validated | End-to-end permission and recovery checks |
+| Embodiment | Design and prototype preparation | Safe incremental sensing and locomotion |
+| Navigation and self-charging | Planned | Controlled route, obstacle and docking experiments |
+
+The milestones are not a percentage-complete estimate. Demonstrated software behavior is distinct from integrated production operation, and neither implies consciousness or metaphysically independent free will.
+
+[Follow the awakening on the official website →](https://www.arkepolo.com/journal.html)
