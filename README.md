@@ -83,6 +83,7 @@ These foundations support the longer-term research into a coherent developing an
 | Dec 17, 2026 | **First Conversation** | Spoken question, local model response and audible reply |
 | Dec 17, 2026 | **First Expressive Display** | Visual listening, thinking and speaking states on the development laptop |
 | Dec 17, 2026 | **First Hands-Free Conversation** | Voice-triggered experimental conversation |
+| Dec 24, 2026 | **[Companion mobile design](companion-design/0.2.2/)** | Approved edge-to-edge interface, version 0.2.2 · [View gallery](https://arkepolo.com/companion-design/) |
 
 ## Development status
 

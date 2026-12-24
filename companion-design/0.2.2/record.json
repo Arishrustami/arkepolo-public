@@ -1,0 +1,37 @@
+{
+  "project": "Arkepolo Companion",
+  "founder": "Arish Rustami",
+  "notice": "Copyright © 2026 Arkepolo. All rights reserved.",
+  "recorded_utc": "2026-12-24T10:39:36+00:00",
+  "release": {
+    "product": "app",
+    "build": "f0528cd80c411e251003",
+    "version": "0.2.2",
+    "edition": "website"
+  },
+  "gallery": "https://arkepolo.com/companion-design/",
+  "capture": "Chromium 161.0.8219.4, 430x932 CSS pixels, 2x resolution, reduced motion, synthetic inputs",
+  "public_app_sha256": {
+    "app-release.json": "bcce7174956410f43ace9a09f9ead8ffc800e75b3ee619067f0bc1c862b98890",
+    "app.css": "5c67713e255e3533c5a93cd891a5d68a1ba6b07fb62f954d8e6d368a367ead75",
+    "app.html": "c036f6fd27442a473839649b17f36e66ea02477b94ed75dd1d8252a48ceb147d",
+    "apple-touch-icon.png": "5fd693e6c2bcb465c3d355298523e354e337fcd918f86a7c31aeec1a76b168eb",
+    "companion.js": "aa9902596d1d78fd189875aa1b63520ff1b36b2291ac6421a5db8929625b1529",
+    "emblem.png": "5a075da5f9babc46ea9f164d9991c7ebc689a87306d11b50bc2e2f0f93a72c67",
+    "favicon.png": "0b5d9d72d5c55daf0ba3d60d6dafae61b253e08a67a5d35d4f02850d95586440",
+    "icon-192.png": "856949f6b703949ef5f6dc565fc2230b2ca472e6775a3d6194aabb245a6b2512",
+    "icon-512.png": "ca4e7f4d8d1eb585d8f30dee32d78b3bb618bdf521e3ae2448b9af2cadd51d18",
+    "index.html": "08e0bc8993bd80609e5485150f83cd5c5618cd1dfc399296d3491b1fd711e547",
+    "install.js": "75ec42a3ce9da010c3d2ae1b7ae991df3651cf546583b8b75e1a9bdea56dc878",
+    "landing.css": "3cc8d01e3f240c9a81239f7a2b66b6da8154bff39bc69564e283e47266265c77",
+    "manifest.webmanifest": "39a5a3e7edb352ccae4d986d0c1e67c6f49798fd56be325a2974ea5960f36c3e",
+    "maskable-512.png": "39a08524b87a6ce929e72f22295e25db940ed1d48f940ed1c09a8301dd79a1f1",
+    "robot-release.json": "b37eed4863609970b6aadac7939a9994914f7d8518093c1b307eeaecac0b748b",
+    "sw.js": "650eae6c643e56cf3f3ced90c420878f3bf37ec7bbdc842293e8b3c56dc3be36"
+  },
+  "screenshots_sha256": {
+    "home.png": "e03237b8445c08eeb510735ed105ff69ebe402cc6cae65fe3088b980c8560a50",
+    "interests.png": "cf47155a2327db00ab242eaf94ba073a8da74135da1ab8038c20261e528b7c9c",
+    "setup.png": "bdaa171cdc680ef39426d5c114d9eb7405d8aca01558ed4284571325522ee848"
+  }
+}
