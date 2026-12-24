@@ -8,9 +8,9 @@ What should a personal AI remember, and who gets to decide? Arkepolo explores ho
 
 <p align="center"><a href="https://arkepolo.com/body.html"><img src="assets/arkepolo-robot-design.png" width="460" alt="Arkepolo robotic companion concept with a low silver shell and blue eye"></a><br><em>Proposed robotic body inspired by a tortoise and an armadillo.</em></p>
 
-**Demonstrated in software** · Local speech recognition, spoken replies, short multi-turn conversations and an expressive display on a development laptop.
+**Earlier software demonstrations** · Local speech recognition, spoken replies, short multi-turn conversations and an expressive display on a development laptop.
 
-**Under investigation** · How approved memories guide conversation, how preferences change and how much initiative a companion should take. The physical robot, navigation and charging remain design goals.
+**Under investigation** · How approved memories guide conversation, how preferences change and how much initiative a companion should take. Navigation has been tested in simulation. Physical movement and charging still require hardware testing.
 
 This public journal documents the research. The engineering source code is private.
 
@@ -50,7 +50,7 @@ Intelligence, knowledge, memory, personality and motivation support this agency 
 
 **Intelligence through learning. Character through experience. Agency through development.**
 
-## The First Awakening
+## First local inference
 
 | | |
 | --- | --- |
@@ -59,7 +59,7 @@ Intelligence, knowledge, memory, personality and motivation support this agency 
 | Founder and creator | Arish Rustami |
 | Development stage | Experimental research prototype |
 
-The First Awakening marks the project's first documented local inference, not a claim of consciousness or sentience.
+This milestone records a local software test. Whether Arkepolo has subjective experience remains an open question.
 
 ## Five foundations
 
@@ -77,19 +77,22 @@ These foundations support the longer-term research into a coherent developing an
 
 | Date | Milestone | Achievement |
 | --- | --- | --- |
-| Dec 12, 2026 | **First Awakening** | First documented local model inference |
+| Dec 12, 2026 | **First local inference** | First documented local model inference |
 | Dec 17, 2026 | **First Voice** | First audible spoken words, recorded by the creator |
 | Dec 17, 2026 | **First Hearing** | Successful local speech recognition |
 | Dec 17, 2026 | **First Conversation** | Spoken question, local model response and audible reply |
 | Dec 17, 2026 | **First Expressive Display** | Visual listening, thinking and speaking states on the development laptop |
 | Dec 17, 2026 | **First Hands-Free Conversation** | Voice-triggered experimental conversation |
 | Dec 24, 2026 | **[Companion mobile design](companion-design/0.2.2/)** | Approved edge-to-edge interface, version 0.2.2 · [View gallery](https://arkepolo.com/companion-design/) |
+| Dec 24, 2026 | **[Companion 0.2.4](https://arkepolo.com/companion/)** | Public preview with temporary profiles, simulated pairing and room boundaries |
 
 ## Development status
 
-**Last verified engineering update: December 17, 2026.**
+**Public record updated December 24, 2026.**
 
-The [website journal](https://arkepolo.com/journal.html) documents an earlier memory checkpoint of 435 tests. On December 17 the broader engineering project recorded 2,166 passing regression tests across ten engine test suites. These results verify tested software behavior; they do not establish full runtime integration or commercial readiness.
+The v0.3.0 simulation passed **2,591 regression tests across 12 suites**, including 435 memory tests. The December 24 Companion review separately passed 13 boundary and connection checks and 4 release checks. These runs covered different software and should be reported separately.
+
+Try the [22 expressions](https://arkepolo.com/expressions.html) or the [Companion preview](https://arkepolo.com/companion/). The preview uses simulated devices. Voice and wake listening are currently off. The [development journal](https://arkepolo.com/journal.html) records earlier milestones.
 
 | Capability | Status |
 | --- | --- |
@@ -103,7 +106,7 @@ The [website journal](https://arkepolo.com/journal.html) documents an earlier me
 | Living mythology and foundational worldview | In development |
 | Consent-based social recognition and relationships | Planned |
 | Physical robotic body and movement | Planned |
-| Autonomous navigation and charging | Planned |
+| Navigation and charging | Route and boundary simulations; physical testing pending |
 
 ## Research and development roadmap
 
@@ -118,9 +121,12 @@ The long-term roadmap is a statement of research intent, not a list of completed
 
 ## Public development journal
 
-- **December 12, 2026:** First Awakening — the beginning of local intelligence.
+- **December 12, 2026:** First documented local inference.
 - **December 17, 2026:** First Voice, First Hearing, First Conversation, expressive states and the first hands-free experiment.
 - **December 22, 2026:** Foundational philosophy expanded to emphasize learning, individual development and bounded agency.
+- **December 24, 2026:** Companion 0.2.4 preview and [Arkepolo demos](https://arkepolo.com/demos.html). The approved 0.2.2 design remains archived.
+
+Arkepolo is currently being developed through an ongoing collaboration between human intelligence and multiple artificial intelligence models, laying the foundation for his own evolving intelligence.
 
 This repository is the public record of selected milestones, demonstrations, research directions and announcements. It is separate from the private engineering codebase. Personal information, private conversations, security details and unreleased implementation source are not published here.
 
@@ -131,13 +137,15 @@ This repository is the public record of selected milestones, demonstrations, res
 © 2026 Arkepolo · Founded by Arish Rustami
 
 
-## Awakening — evidence ledger
+## Engineering evidence
 
-**Public record reviewed: December 22, 2026.** Engineering validation below is dated to its recorded checkpoint; this is a documentation update, not a new engine release.
+**Public record reviewed: December 24, 2026.** Engineering validation below is dated to its recorded checkpoint; this is a documentation update, not a new engine release.
 
 | Evidence | Recorded result | Scope |
 | --- | ---: | --- |
-| Regression tests | 2,166 passing | Ten engine test suites, December 17 |
+| Simulation v0.3.0 | 2,591 passing | 12 suites, including memory |
+| Companion 0.2.4 | 17 passing | December 24 · 13 boundary and connection checks, 4 release checks |
+| Earlier regression tests | 2,166 passing | Ten engine test suites, December 17 |
 | Memory foundations | 64 passing tests | v0.2.0-alpha.1 |
 | Memory architecture | 204 passing tests | v0.2.0-alpha.2 |
 | Memory governance | 435 passing tests | v0.2.0-alpha.3, December 13 |
@@ -159,8 +167,8 @@ The memory test counts describe successive checkpoints and must not be added to 
 | Individuality and motivation | Research in progress | Reviewed learning, preferences and bounded initiative |
 | Safety and human oversight | Memory governance validated | End-to-end permission and recovery checks |
 | Embodiment | Design and prototype preparation | Safe incremental sensing and locomotion |
-| Navigation and self-charging | Planned | Controlled route, obstacle and docking experiments |
+| Navigation and self-charging | Simulated routes; hardware testing pending | Controlled route, obstacle and docking experiments |
 
 The milestones are not a percentage-complete estimate. Demonstrated software behavior is distinct from integrated production operation, and neither implies consciousness or metaphysically independent free will.
 
-[Follow the awakening on the official website →](https://www.arkepolo.com/journal.html)
+[Read the development journal →](https://arkepolo.com/journal.html)
